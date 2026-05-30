@@ -95,6 +95,10 @@ ul{
     width: 20%;
 }
 
+.contact-btn:hover img{
+    content:url("./images/ChatGPT Image May 30, 2026, 04_09_26 PM.png");
+}
+
 .primary-btn:hover{
 
     background:white;
@@ -125,6 +129,8 @@ ul{
     background:var(--primary);
     color:white;
 }
+
+
 
 .menu-btn{
 
