@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compliance Landing Page</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <!-- Replace with actual logo -->
+            <img src="images/Logo.png" alt="logo">
+        </div>
+
+        <nav class="desktop-nav">
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Our Services</a>
+            <a href="#">Pricing</a>
+            <a href="#">FAQ</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div style="display: flex; gap: 20px;">
+            <button class="primary-btn contact-btn">
+                <img src="./images/Contact-icon.png" style="height: 20px; " alt="">
+                Contact Us
+            </button>
+    
+            <button id="menuBtn" class="menu-btn">
+                <img src="./images/Menu.png" alt="">
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- MOBILE MENU -->
+
+    <div id="overlay" class="overlay"></div>
+
+<aside id="sidebar" class="sidebar">
+
+    <div class="sidebar-header">
+        <img src="./images/Logo.png" alt="">
+        <button id="closeBtn">✕</button>
+    </div>
+
+    <a href="#"> <img src="./images/Home.png" style="height: 25px; width: 25px;"  alt=""> Home</a>
+    <a href="#"><img src="./images/AboutUs.png" style="height: 25px; width: 25px;"  alt=""> About Us</a>
+    <a href="#"><img src="./images/Our Services.png" style="height: 25px; width: 25px;"  alt=""> Our Services</a>
+    <a href="#"><img src="./images/Pricing.png" style="height: 25px; width: 25px;"  alt=""> Pricing</a>
+    <a href="#"><img src="./images/FAQ.png" style="height: 25px; width: 25px;"  alt=""> FAQ</a>
+    <a href="#"><img src="./images/Contact.png" style="height: 25px; width: 25px;"  alt=""> Contact</a>
+
+    <button class="primary-btn">
+        Contact Us
+    </button>
+
+</aside>
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Simplifying
+                <div class="underline-div" style="display: flex; gap: 10px;">
+                    <span style="display: flex; flex-direction: column;">Compliance <img class="underline" src="./images/underline-Vector.png" alt=""></span>
+                    For
+
+                </div>
+                Research Analysts
+            </h1>
+
+            <p>
+                Stay Focused On Your Insights—We'll Handle The Compliance.
+                Our Expert Solutions Ensure Your Research Practices Meet
+                Every Regulatory Requirement With Confidence And Ease.
+            </p>
+
+            <ul>
+                <li style="display: flex; gap: 5px;"><img src="./images/check-sign.png" style="height: 20px; width: 20px;" alt="">End-To-End Compliance Support</li>
+                <li style="display: flex; gap: 5px;"><img src="./images/check-sign.png" style="height: 20px; width: 20px;" alt="">Regulatory Filings Made Simple</li>
+                <li style="display: flex; gap: 5px;"><img src="./images/check-sign.png" style="height: 20px; width: 20px;" alt="">Tailored Solutions For Independent Analysts & Firms</li>
+                
+            </ul>
+
+            <div class="hero-buttons">
+                <button class="primary-btn">
+                    Get Started
+                    
+                </button>
+
+                <button class="secondary-btn">
+                    Book A Consultation
+                </button>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <!-- Hero Illustration -->
+            <img
+                src="./images/Banner Image.png"
+                alt="hero illustration">
+
+        </div>
+
+    </section>
+
+    <!-- WHY SECTION -->
+
+    <section class="why">
+
+        <div class="why-heading">
+
+            <h2>
+                Why <span>Compliance Matters</span><br>
+                For Research Analysts
+            </h2>
+
+            <p>
+                In today's regulatory environment, even a small oversight
+                can lead to penalties, reputational risks and loss of
+                client trust. We help research analysts navigate complex
+                compliance requirements so they can focus on delivering
+                high-quality research without worry.
+            </p>
+
+        </div>
+
+        <div class="why-content">
+
+            <div class="why-image">
+
+                <!-- Compliance Illustration -->
+                <img
+                    src="./images/Section2-Image.png" style="height: 100%; width: 85%;"
+                    alt="compliance illustration">
+
+                <img src="./images/Vector2.png" style="height: 80px; width: 30px;" alt="">
+
+            </div>
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <img src="./images/Regulatory Clarity.png" alt="">
+
+                    <div>
+
+                        <h3>Regulatory Clarity</h3>
+    
+                        <p>
+                            We Decode Complex Compliance Rules Into
+                            Simple Actionable Steps.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <img src="./images/Hassle-Free Filings Clarity.png" alt="">
+
+                    <div>
+
+                        <h3>Hassle-Free Filings</h3>
+    
+                        <p>
+                            From Registration To Ongoing Reporting—
+                            We Manage It End-To-End.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <img src="./images/Risk Protection.png" alt="">
+
+                    <div>
+
+                        <h3>Risk Protection</h3>
+    
+                        <p>
+                            Stay Ahead Of Audits, Inspections,
+                            And Compliance Gaps.
+                        </p>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script>
+const menuBtn = document.getElementById("menuBtn");
+const closeBtn = document.getElementById("closeBtn");
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("overlay");
+
+menuBtn.addEventListener("click", () => {
+    sidebar.classList.add("active");
+    overlay.classList.add("active");
+});
+
+closeBtn.addEventListener("click", closeMenu);
+
+overlay.addEventListener("click", closeMenu);
+
+function closeMenu(){
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+}
+    </script>
+
+</body>
+</html>
